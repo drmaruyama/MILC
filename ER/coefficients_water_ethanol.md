@@ -2,6 +2,25 @@
 
 Tables 1–3 summarize the MILC-ER coefficients for the mPY–HNC descriptor set in water–ethanol mixtures at 283.15, 298.15, and 313.15 K, respectively.
 At each temperature, the coefficients were determined independently for each ethanol content, ranging from 0 to 100 wt% in increments of 10 wt%, using the 18-molecule reference set.
+The numbers of water and ethanol molecules in each solvent system are listed in the table below.
+
+## Solvent compositions
+
+Numbers of water and ethanol molecules in the simulation box at each ethanol content.
+
+| Ethanol content (wt%) | Water | Ethanol |
+|---:|---:|---:|
+| 0   | 3000 | 0    |
+| 10  | 2693 | 117  |
+| 20  | 2403 | 235  |
+| 30  | 2100 | 352  |
+| 40  | 1802 | 470  |
+| 50  | 1498 | 586  |
+| 60  | 1200 | 704  |
+| 70  | 901  | 822  |
+| 80  | 600  | 939  |
+| 90  | 300  | 1056 |
+| 100 | 0    | 1173 |
 
 ## Table 1. 283.15 K
 
@@ -34,7 +53,7 @@ The coefficients were determined for each solvent composition using the 18-molec
 | 20  | 0.857 | -0.001 |  0.142 |  0.106 |
 | 30  | 0.774 |  0.023 |  0.007 |  0.087 |
 | 40  | 0.777 |  0.031 |  0.068 |  0.050 |
-| 50  | 0.783 |  0.031 |  0.148 |  0.024 |
+| 50  | 0.783 |  0.031 |  0.148 |  0.051 |
 | 60  | 0.785 |  0.041 |  0.084 | -0.009 |
 | 70  | 0.918 | -0.018 |  0.045 |  0.031 |
 | 80  | 0.731 |  0.084 |  0.077 | -0.084 |
