@@ -6,8 +6,8 @@ This directory provides the coefficients of the multi-input linear correction me
 
 | File | Contents |
 |:---|:---|
-| [coefficients_pure_solvents.md](milc_er_coefficients_pure_solvents.md) | Coefficients for pure water, ethanol, and benzene at 298.15 K |
-| [coefficients_water_ethanol.md](milc_er_coefficients_water_ethanol.md) | Coefficients for water–ethanol mixtures from 0 to 100 wt% ethanol in increments of 10 wt% at 283.15, 298.15, and 313.15 K, together with the numbers of water and ethanol molecules in each solvent system |
+| [coefficients_pure_solvents.md](coefficients_pure_solvents.md) | Coefficients for pure water, ethanol, and benzene at 298.15 K |
+| [coefficients_water_ethanol.md](coefficients_water_ethanol.md) | Coefficients for water–ethanol mixtures from 0 to 100 wt% ethanol in increments of 10 wt% at 283.15, 298.15, and 313.15 K, together with the numbers of water and ethanol molecules in each solvent system |
 
 ## How to use the coefficients
 
